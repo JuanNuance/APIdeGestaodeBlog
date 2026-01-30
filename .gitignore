@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+.venv/
+venv/
+
+# Env files
+.env
+.env.*
+
+# dotenv local override
+.env.local
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# Local database files
+*.db
+
+database.db
+*.sqlite
+*.sqlite3
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Logs
+*.log
+logs/
+
+# Secrets / keys
+*.pem
+*.key
+*.crt
+*.p12
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Testing / virtual env / build
+.tox/
+.nox/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Linter / tool files
+.pylint.d/
+.ruff_cache/
+
+
